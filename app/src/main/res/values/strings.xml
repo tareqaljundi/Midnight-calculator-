@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Third of the Night — Zarqa</string>
+    <string name="app_title">Third of the Night</string>
+    <string name="app_subtitle">Zarqa, Jordan · calculated automatically each day</string>
+
+    <string name="label_midnight">Islamic Midnight: %1$s (notified 1h before)</string>
+    <string name="label_maghrib">Maghrib: %1$s</string>
+    <string name="label_fajr">Fajr (next day): %1$s</string>
+    <string name="label_first_third">Start of 1st third: %1$s</string>
+    <string name="label_last_third">Start of last third: %1$s</string>
+
+    <string name="toggle_notifications">Notify me 1 hour before midnight every night</string>
+    <string name="footer_note">Times use the Jordan Awqaf method (Fajr 18°) with fixed Zarqa coordinates. Recalculated fresh every day — no internet needed.</string>
+
+    <string name="channel_name">Midnight of the Night — 1 hour reminder</string>
+    <string name="channel_description">Daily notification 1 hour before the Islamic midnight time</string>
+    <string name="notification_title">1 hour until midnight of the night</string>
+    <string name="notification_text">Midnight is coming up — the midpoint between Maghrib and Fajr in Zarqa tonight.</string>
+    <string name="notification_text_with_time">Midnight tonight is at %1$s — about an hour from now.</string>
+</resources>
